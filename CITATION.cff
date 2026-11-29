@@ -5,7 +5,8 @@ type: software
 authors:
   - given-names: Muhammad
     family-names: Amjad
-version: 0.1.0
+version: 0.2.0
+repository-code: "https://github.com/AmjadTheAnalyst/hh-rlhf-alignment-audit"
 keywords:
   - RLHF
   - preference data
