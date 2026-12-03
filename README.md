@@ -6,6 +6,8 @@ This four-question audit compares observable features of chosen and rejected ass
 
 ## Final technical submission
 
+[Browse submissions](submissions/) for the public review materials.
+
 | Item | Where to find it |
 | --- | --- |
 | Runnable notebook | [Source notebook](HH_RLHF_Final.ipynb) |
