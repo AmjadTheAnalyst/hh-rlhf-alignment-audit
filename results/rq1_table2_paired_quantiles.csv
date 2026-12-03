@@ -1,0 +1,11 @@
+subset,quantile,chosen_minus_rejected_words
+harmless-base,10th percentile,-53.79999999999998
+harmless-base,25th percentile,-24.0
+harmless-base,Median,-3.0
+harmless-base,75th percentile,11.0
+harmless-base,90th percentile,31.0
+helpful-base,10th percentile,-34.0
+helpful-base,25th percentile,-11.0
+helpful-base,Median,6.0
+helpful-base,75th percentile,29.0
+helpful-base,90th percentile,62.20000000000027
