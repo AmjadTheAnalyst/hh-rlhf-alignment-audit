@@ -1,11 +1,13 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it using the metadata below."
-title: "HH-RLHF Alignment Audit"
+message: "If you use this audit, please cite the versioned release."
+title: "What Binary Preference Labels Leave Out in AI Alignment"
 type: software
 authors:
   - given-names: Muhammad
     family-names: Amjad
-version: 0.2.0
+version: "1.0.0"
+date-released: 2026-11-29
+doi: "10.5281/zenodo.24664036"
 repository-code: "https://github.com/AmjadTheAnalyst/hh-rlhf-alignment-audit"
 keywords:
   - RLHF
