@@ -10,7 +10,7 @@ This four-question audit compares observable features of chosen and rejected ass
 | --- | --- |
 | Runnable notebook | [Source notebook](HH_RLHF_Final.ipynb) |
 | Saved run | [Executed Kaggle notebook](HH_RLHF_Final_Kaggle_Executed.ipynb) |
-| Verified outputs | [Download the aggregate results ZIP](https://github.com/AmjadTheAnalyst/hh-rlhf-alignment-audit/releases/download/v1.0.0/HH_RLHF_Final_Kaggle_Results.zip) |
+| Verified outputs | [Browse all figures and tables](results/) · [Download the aggregate results ZIP](https://github.com/AmjadTheAnalyst/hh-rlhf-alignment-audit/releases/download/v1.0.0/HH_RLHF_Final_Kaggle_Results.zip) |
 | Versioned copies | [GitHub v1.0.0](https://github.com/AmjadTheAnalyst/hh-rlhf-alignment-audit/releases/tag/v1.0.0) · [Zenodo v1.0.0](https://doi.org/10.5281/zenodo.24664036) |
 | Selected journal | [Ethics and Information Technology](Target_Journal.txt) |
 | Final revised proposal and ChatGPT assessment | Course submission materials |
